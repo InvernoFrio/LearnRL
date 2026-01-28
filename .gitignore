@@ -1,43 +1,61 @@
-# Prerequisites
-*.d
+# Generated .gitignore — ignore common OS, editors, Python, C++ build outputs
 
-# Compiled Object files
-*.slo
-*.lo
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+.venv/
+ENV/
+
+# C/C++ build artifacts
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
 *.so
-*.dylib
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
 *.exe
 *.out
 *.app
+*.lib
+*.a
+*.lo
+*.la
+*.ilk
+*.pch
+*.pdb
 
-# debug information files
-*.dwo
+# CMake and build directories
+build/
+bin/
+cmake_build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
 
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Coverage and reports
+coverage/
+*.coverage
+htmlcov/
+
+# Project output
 output/
+
